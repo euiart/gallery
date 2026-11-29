@@ -411,6 +411,32 @@
           "#e8d26a"
         ]
       }
+    },
+    {
+      "id": "wmwz1nced5v01",
+      "pos": {
+        "s": 15.4,
+        "y": 0.58,
+        "wall": 2
+      },
+      "note": "",
+      "size": "",
+      "year": "2026",
+      "image": "",
+      "title": "오프라인 전시회 영상",
+      "video": {
+        "out": 0.55,
+        "url": "https://youtu.be/3MRAvfrDwr8?si=IX04Qtj1nunOsLbe",
+        "kind": "tv"
+      },
+      "medium": "영상",
+      "no_book": true,
+      "title_en": "",
+      "width_cm": 120,
+      "height_cm": 68,
+      "no_caption": true,
+      "size_fixed": true,
+      "spot_power": 0
     }
   ],
   "artist": {
@@ -561,5 +587,6 @@
       "선 위에 번지는 색도 같은 움직임을 따른다. 하나의 색이 자리를 잡아 영역을 이루면, 다른 색이 그 경계로 스며들어 영역을 허물고 또 다른 영역을 만든다. 영토화와 탈영토화가 되풀이되는 사이, 경계는 어디에도 고정되지 않고 끊임없이 다시 그려진다.",
       "이처럼 우리는 서로에게 영향을 주고받으며 끊임없이 변화한다. 이 작업이 보는 이에게, 자신을 둘러싼 보이지 않는 관계망을 떠올리는 작은 계기가 되기를 바란다."
     ]
-  }
+  },
+  "share_image": "https://lxytcwnkrccgqnyemjib.supabase.co/storage/v1/object/public/gallery/seo-euijeong/share/1795784271093-4byj47.jpg"
 }
