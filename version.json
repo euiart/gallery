@@ -1,10 +1,10 @@
 {
- "version": "v70",
- "date": "2026-12-11",
+ "version": "v71",
+ "date": "2026-12-12",
  "files": {
-  "assets/help/ko.html": "dab42d1bee98e1ff",
-  "assets/help/en.html": "b9d406d38be35ed0",
-  "assets/help/ja.html": "2a37b256f21042a8",
+  "assets/help/ko.html": "d9871e1183cb05cb",
+  "assets/help/en.html": "f4fe395d2ac76ccc",
+  "assets/help/ja.html": "9a4564402099ff42",
   "assets/euiart-photo-edit.js": "448bfde1ea32fe35"
  }
 }
